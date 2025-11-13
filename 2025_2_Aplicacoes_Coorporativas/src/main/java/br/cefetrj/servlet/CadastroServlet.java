@@ -15,7 +15,7 @@ public class CadastroServlet extends HttpServlet {
         response.setCharacterEncoding("UTF-8");
         response.getWriter().println("<html><body>");
         response.getWriter().println("Nome: " + request.getParameter("nome") + "<br>");
-        response.getWriter().println("Cpf: " + request.getParameter("cpf") + "<br>");
+        response.getWriter().println("Documento: " + request.getParameter("documento") + "<br>");
         response.getWriter().println("</body></html>");
     }
 }

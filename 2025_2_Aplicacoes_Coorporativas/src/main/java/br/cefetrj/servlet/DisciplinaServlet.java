@@ -11,9 +11,9 @@ public class DisciplinaServlet extends GenericServlet<Disciplina> {
     @Override
     protected Disciplina preencherEntidade(HttpServletRequest request) {
     Disciplina disciplina = new Disciplina();
-    String idParam = request.getParameter("id");
-    if (idParam != null && !idParam.isEmpty()) {
-        disciplina.setId(Integer.parseInt(idParam));
+    String id = request.getParameter("id");
+    if (id != null && !id.isEmpty()) {
+        disciplina.setId(Integer.parseInt(id));
     }
     disciplina.setNome(request.getParameter("nome"));
     disciplina.setCargaHoraria( Integer.parseInt(request.getParameter("cargaHoraria")));

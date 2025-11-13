@@ -11,9 +11,9 @@ public class ProfessorServlet extends GenericServlet<Professor> {
     @Override
     protected Professor preencherEntidade(HttpServletRequest request) {
     Professor professor = new Professor();
-    String idParam = request.getParameter("id");
-    if (idParam != null && !idParam.isEmpty()) {
-        professor.setId(Integer.parseInt(idParam));
+    String id = request.getParameter("id");
+    if (id != null && !id.isEmpty()) {
+        professor.setId(Integer.parseInt(id));
     }
     professor.setNome(request.getParameter("nome"));
     professor.setCpf(request.getParameter("cpf"));

@@ -11,12 +11,12 @@ public class TurmaServlet extends GenericServlet<Turma> {
     @Override
     protected Turma preencherEntidade(HttpServletRequest request) {
     Turma turma = new Turma();
-    String idParam = request.getParameter("id");
-    if (idParam != null && !idParam.isEmpty()) {
-        turma.setId(Integer.parseInt(idParam));
+    String id = request.getParameter("id");
+    if (id != null && !id.isEmpty()) {
+        turma.setId(Integer.parseInt(id));
     }
     turma.setNome(request.getParameter("nome"));
-    turma.setNumerodeAlunos( Integer.parseInt(request.getParameter("numerodeAlunos")));
+    turma.setNumerodeAlunos(Integer.parseInt(request.getParameter("numerodeAlunos")));
     turma.setDisciplina(request.getParameter("disciplina"));
     return turma;
     }
